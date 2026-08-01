@@ -8,7 +8,7 @@ Welcome to the Project Index! This repository contains 100 hands-on projects des
 ### Level 1: IT & Network Foundations
 | Status | # | Project | Domain |
 |:---:|---:|:---|:---|
-| [ ] | 1 | Build a Linux VM and document installation | System |
+| [✅] | 1 | Build a Linux VM and document installation | System |
 | [ ] | 2 | Create a dual-VM network using VirtualBox | Networking |
 | [ ] | 3 | Configure static IPs and test connectivity | Networking |
 | [ ] | 4 | Capture ICMP packets with Wireshark | Networking |
